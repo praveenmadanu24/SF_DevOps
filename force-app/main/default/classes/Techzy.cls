@@ -20,4 +20,4 @@ public with sharing class Techzy {
     }
 }
 
-// Sample apex code created by Praveen
+// Sample apex code created by Praveen Kumar
